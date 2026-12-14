@@ -1,5 +1,7 @@
 # Keyspoor
 
+> **Stack note:** Focused specifically on offline secret scanning (Git hooks, CI, read-only MCP). For broader coding-agent guardrails, start with [vibeguard](https://github.com/majiayu000/vibeguard).
+
 **Offline secret scanning for AI coding workflows.**
 Keyspoor scans files, staged Git changes, local Git history and ZIP/tar/gzip
 archives, with redacted JSON, JSONL and SARIF results. Use it as a native CLI,
